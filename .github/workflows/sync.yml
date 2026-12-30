@@ -1,0 +1,46 @@
+name: Sync e-show sites (every 2 hours)
+
+on:
+  schedule:
+    # UTC 00:00, 02:00, 04:00, ... (every 2 hours)
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: e-show-sites-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch, adapt and write db.json
+        run: python scripts/sync.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet && git diff --cached --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
+            echo "No changes detected, nothing to commit."
+            exit 0
+          fi
+          git add db.json sites-meta.json source/ziyuanzu-cms-interfaces.json
+          if git diff --cached --quiet; then
+            echo "Generated files unchanged, nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore: sync e-show sites ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+          git push

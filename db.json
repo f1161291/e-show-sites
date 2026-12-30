@@ -1,0 +1,369 @@
+{
+  "sites": [
+    {
+      "key": "apiyutu_com_api_php_provide_vod_36cf525f",
+      "name": "玉兔资源站",
+      "api": "https://apiyutu.com/api.php/provide/vod"
+    },
+    {
+      "key": "155api_com_api_php_provide_vod_df027164",
+      "name": "155资源站",
+      "api": "https://155api.com/api.php/provide/vod"
+    },
+    {
+      "key": "bfzyapi_com_api_php_provide_vod_8dd44447",
+      "name": "暴风资源站",
+      "api": "https://bfzyapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "jkunzyapi_com_api_php_provide_vod_47c63549",
+      "name": "JKUN资源站",
+      "api": "https://jkunzyapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_niuniuzy_me_api_php_provide_vod_2af76aff",
+      "name": "牛牛资源",
+      "api": "https://api.niuniuzy.me/api.php/provide/vod"
+    },
+    {
+      "key": "cj_yayazy_net_api_php_provide_vod_13e7e468",
+      "name": "鸭鸭资源站",
+      "api": "https://cj.yayazy.net/api.php/provide/vod"
+    },
+    {
+      "key": "api_wujinapi_me_api_php_provide_vod_0f065790",
+      "name": "无尽资源站",
+      "api": "https://api.wujinapi.me/api.php/provide/vod"
+    },
+    {
+      "key": "api_guangsuapi_com_api_php_provide_vod_fb3a7449",
+      "name": "光速资源站",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "haohuazy_com_api_php_provide_vod_6b1e29e9",
+      "name": "豪华资源站",
+      "api": "https://haohuazy.com/api.php/provide/vod"
+    },
+    {
+      "key": "jszyapi_com_api_php_provide_vod_e31446c0",
+      "name": "极速资源站",
+      "api": "https://jszyapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_xiaojizy_live_provide_vod_69c450c1",
+      "name": "小鸡资源站",
+      "api": "https://api.xiaojizy.live/provide/vod"
+    },
+    {
+      "key": "360zy_com_api_php_provide_vod_11dd9edb",
+      "name": "360资源站",
+      "api": "https://360zy.com/api.php/provide/vod"
+    },
+    {
+      "key": "hsckzy888_com_api_php_provide_vod_ff188d9f",
+      "name": "X色仓库资源",
+      "api": "https://hsckzy888.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_ddapi_cc_api_php_provide_vod_39e1e9be",
+      "name": "滴滴资源站",
+      "api": "https://api.ddapi.cc/api.php/provide/vod"
+    },
+    {
+      "key": "91md_me_api_php_provide_vod_f6db9d43",
+      "name": "麻豆资源站",
+      "api": "https://91md.me/api.php/provide/vod"
+    },
+    {
+      "key": "jipinvip1_com_api_php_provide_vod_a4a71671",
+      "name": "新极品资源站",
+      "api": "https://jipinvip1.com/api.php/provide/vod"
+    },
+    {
+      "key": "lbapi9_com_api_php_provide_vod_38310ff7",
+      "name": "乐播资源站",
+      "api": "https://lbapi9.com/api.php/provide/vod"
+    },
+    {
+      "key": "apilj_com_api_php_provide_vod_c3936614",
+      "name": "辣椒资源站",
+      "api": "https://apilj.com/api.php/provide/vod"
+    },
+    {
+      "key": "apilsbzy1_com_api_php_provide_vod_75d08aa6",
+      "name": "老色X资源站",
+      "api": "https://apilsbzy1.com/api.php/provide/vod"
+    },
+    {
+      "key": "lovedan_net_api_php_provide_vod_99865803",
+      "name": "艾旦资源站",
+      "api": "https://lovedan.net/api.php/provide/vod"
+    },
+    {
+      "key": "suonizy_net_api_php_provide_vod_124bdf8c",
+      "name": "索尼采集站",
+      "api": "https://suonizy.net/api.php/provide/vod"
+    },
+    {
+      "key": "mtzy5_com_api_php_provide_vod_5410b7b9",
+      "name": "茅台资源站",
+      "api": "https://mtzy5.com/api.php/provide/vod"
+    },
+    {
+      "key": "dbzy_tv_api_php_provide_vod_0c0e535f",
+      "name": "豆瓣资源站",
+      "api": "https://dbzy.tv/api.php/provide/vod"
+    },
+    {
+      "key": "apidanaizi_com_api_php_provide_vod_007cf99c",
+      "name": "大X子资源站",
+      "api": "https://apidanaizi.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_souavzyw_net_api_php_provide_vod_a2e34cff",
+      "name": "搜A-V资源站",
+      "api": "https://api.souavzyw.net/api.php/provide/vod"
+    },
+    {
+      "key": "zuidazy_me_api_php_provide_vod_7f1030de",
+      "name": "最大资源站",
+      "api": "http://zuidazy.me/api.php/provide/vod"
+    },
+    {
+      "key": "jyzyapi_com_provide_vod_ddffc511",
+      "name": "金鹰资源站 (1)",
+      "api": "https://jyzyapi.com/provide/vod"
+    },
+    {
+      "key": "subocj_com_api_php_provide_vod_a08cccf8",
+      "name": "速播资源站 (1)",
+      "api": "https://subocj.com/api.php/provide/vod"
+    },
+    {
+      "key": "www_suboziyuan_net_api_php_provide_vod_3cf81a61",
+      "name": "速播资源站 (2)",
+      "api": "https://www.suboziyuan.net/api.php/provide/vod"
+    },
+    {
+      "key": "hongniuzy2_com_api_php_provide_vod_6e2f736d",
+      "name": "红牛资源站 (1)",
+      "api": "http://hongniuzy2.com/api.php/provide/vod"
+    },
+    {
+      "key": "huyazy_net_api_php_provide_vod_61b68a17",
+      "name": "虎牙资源站",
+      "api": "https://huyazy.net/api.php/provide/vod"
+    },
+    {
+      "key": "m3u8_apiyhzy_com_api_php_provide_vod_fa9cffc9",
+      "name": "樱花资源站",
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "p2100_net_api_php_provide_vod_64b41882",
+      "name": "飘零影院资源站",
+      "api": "https://p2100.net/api.php/provide/vod"
+    },
+    {
+      "key": "ffzy5_tv_api_php_provide_vod_b71cd2c8",
+      "name": "非凡资源站",
+      "api": "https://ffzy5.tv/api.php/provide/vod"
+    },
+    {
+      "key": "www_mdzyapi_com_api_php_provide_vod_6a2267f9",
+      "name": "魔都资源站",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "tyyszyapi_com_api_php_provide_vod_4fa9f09a",
+      "name": "天涯影视资源站",
+      "api": "https://tyyszyapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "iqiyizyapi_com_api_php_provide_vod_706bb284",
+      "name": "爱奇艺资源站",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "ikunzyapi_com_api_php_provide_vod_108ac40f",
+      "name": "爱坤资源站",
+      "api": "https://ikunzyapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_douapi_cc_api_php_provide_vod_d136a11b",
+      "name": "豆豆资源站",
+      "api": "https://api.douapi.cc/api.php/provide/vod"
+    },
+    {
+      "key": "dadiapi_com_api_php_3e54bd4c",
+      "name": "大地资源站",
+      "api": "https://dadiapi.com/api.php"
+    },
+    {
+      "key": "caiji_semaozy_net_inc_api_php_c5e83d2f",
+      "name": "色猫资源站",
+      "api": "https://caiji.semaozy.net/inc/api.php"
+    },
+    {
+      "key": "api_apibdzy_com_api_php_provide_vod_38e1805f",
+      "name": "百度云资源站",
+      "api": "https://api.apibdzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "www_jingpinx_com_api_php_provide_vod_0287c9f8",
+      "name": "精品X资源站",
+      "api": "https://www.jingpinx.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_maoyanapi_top_api_php_provide_vod_aedf2d1e",
+      "name": "猫眼资源",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod"
+    },
+    {
+      "key": "www_msnii_com_api_json_php_d17c8502",
+      "name": "美少女资源站",
+      "api": "https://www.msnii.com/api/json.php"
+    },
+    {
+      "key": "www_gdlsp_com_api_json_php_ee8c114c",
+      "name": "香系源资源站",
+      "api": "https://www.gdlsp.com/api/json.php"
+    },
+    {
+      "key": "www_pgxdy_com_api_json_php_6dcdf732",
+      "name": "X色A-V资源站",
+      "api": "https://www.pgxdy.com/api/json.php"
+    },
+    {
+      "key": "www_xrbsp_com_api_json_php_1caff326",
+      "name": "清水源资源站",
+      "api": "https://www.xrbsp.com/api/json.php"
+    },
+    {
+      "key": "www_kxgav_com_api_json_php_ccf9f78a",
+      "name": "白嫖资源站",
+      "api": "https://www.kxgav.com/api/json.php"
+    },
+    {
+      "key": "www_xxibaozyw_com_api_php_provide_vod_faa28b42",
+      "name": "细胞网资源站",
+      "api": "https://www.xxibaozyw.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_vnzyz_com_api_php_provide_vod_65a56059",
+      "name": "越南资源站",
+      "api": "https://api.vnzyz.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_okzy_com_api_php_provide_vod_ea5437df",
+      "name": "ok资源站",
+      "api": "https://api.okzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_yzzy_com_api_php_provide_vod_86bd3a66",
+      "name": "优质资源站",
+      "api": "https://api.yzzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_ryzy_com_api_php_provide_vod_4920e9cb",
+      "name": "如意资源站",
+      "api": "https://api.ryzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_kczy_com_api_php_provide_vod_3d6a0414",
+      "name": "快车资源站",
+      "api": "https://api.kczy.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_xlzy_com_api_php_provide_vod_8bbb2f0e",
+      "name": "新浪资源站",
+      "api": "https://api.xlzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_hnzy2_com_api_php_provide_vod_39ad95fb",
+      "name": "红牛资源站 (2)",
+      "api": "https://api.hnzy2.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_sdzy_com_api_php_provide_vod_a15d2b4e",
+      "name": "闪电资源",
+      "api": "https://api.sdzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_ckzy_com_api_php_provide_vod_d83ec4ec",
+      "name": "ck资源站",
+      "api": "https://api.ckzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_yjzy_com_api_php_provide_vod_0fd5e559",
+      "name": "雅集资源站",
+      "api": "https://api.yjzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_ukuzy_com_api_php_provide_vod_66496b22",
+      "name": "u酷资源站",
+      "api": "https://api.ukuzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "api_jyzy_com_api_php_provide_vod_2c478d4b",
+      "name": "金鹰资源站 (2)",
+      "api": "https://api.jyzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "shayuapi_com_api_php_provide_vod_8f331418",
+      "name": "鲨鱼资源站",
+      "api": "https://shayuapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "slapibf_com_api_php_provide_vod_678b11e6",
+      "name": "森林资源站",
+      "api": "https://slapibf.com/api.php/provide/vod"
+    },
+    {
+      "key": "fhapi9_com_api_php_provide_vod_ea9d248a",
+      "name": "番号资源站",
+      "api": "http://fhapi9.com/api.php/provide/vod"
+    },
+    {
+      "key": "xxavs_com_api_php_provide_vod_7b8e0118",
+      "name": "湿乐园资源站",
+      "api": "https://xxavs.com/api.php/provide/vod"
+    },
+    {
+      "key": "aosikazy_com_api_php_provide_vod_b05b2691",
+      "name": "奥斯卡资源站",
+      "api": "https://aosikazy.com/api.php/provide/vod"
+    },
+    {
+      "key": "naixxzy_com_api_php_provide_vod_f798b3fc",
+      "name": "奶香香资源站",
+      "api": "https://naixxzy.com/api.php/provide/vod"
+    },
+    {
+      "key": "thzy1_me_api_php_provide_vod_4d7f3fb7",
+      "name": "桃花资源站",
+      "api": "https://thzy1.me/api.php/provide/vod"
+    },
+    {
+      "key": "fqzy_me_api_php_provide_vod_c0d499d0",
+      "name": "番茄资源站",
+      "api": "https://fqzy.me/api.php/provide/vod"
+    },
+    {
+      "key": "heiliaozyapi_com_api_php_provide_vod_c1853d37",
+      "name": "黑料资源站",
+      "api": "https://heiliaozyapi.com/api.php/provide/vod"
+    },
+    {
+      "key": "www_xiangjiaozyw_com_api_php_provide_vod_dd49eee9",
+      "name": "香蕉资源站",
+      "api": "https://www.xiangjiaozyw.com/api.php/provide/vod"
+    },
+    {
+      "key": "bhziyuan_com_api_php_provide_vod_f8ca8826",
+      "name": "百花资源站",
+      "api": "https://bhziyuan.com/api.php/provide/vod"
+    }
+  ]
+}
