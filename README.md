@@ -17,7 +17,7 @@
 方式一：远程配置（推荐，e-show 会自动缓存 5 分钟）
 
 ```env
-REMOTE_DB_URL=https://raw.githubusercontent.com/<OWNER>/e-show-sites/main/db.json
+REMOTE_DB_URL=https://raw.githubusercontent.com/f1161291/e-show-sites/main/db.json
 ```
 
 方式二：Vercel 部署，使用 `SITES_JSON` 指向同一文件（或填入其 JSON 内容 / Base64）。
