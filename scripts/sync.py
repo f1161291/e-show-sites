@@ -25,10 +25,11 @@ SOURCE_URL = os.environ.get(
 )
 ROOT = Path(__file__).resolve().parent.parent
 TIMEOUT = int(os.environ.get("HTTP_TIMEOUT", "25"))
-RETRIES = int(os.environ.get("HTTP_RETRIES", "3"))
+RETRIES = int(os.environ.get("HTTP_RETRIES", "5"))
 MIN_SITES = int(os.environ.get("MIN_SITES", "5"))
 
 SPEED_RANK = {"fast": 0, "medium": 1, "slow": 2}
+BASE58_ALPHABET = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
 USER_AGENT = (
     "Mozilla/5.0 (compatible; e-show-sites-sync/1.0; "
     "+https://github.com/EdNovas/e-show)"
@@ -77,6 +78,22 @@ def make_key(url: str) -> str:
     slug = "_".join(part for part in (host, path) if part)[:48] or "site"
     digest = hashlib.sha1(api_dedup_key(url).encode("utf-8")).hexdigest()[:8]
     return f"{slug}_{digest}"
+
+
+def make_moontv_key(url: str) -> str:
+    """MoonTVPlus requires lowercase alphanumeric keys."""
+    return re.sub(r"[^a-z0-9]", "", make_key(url))[:64]
+
+
+def base58_encode(data: bytes) -> str:
+    """Bitcoin Base58 encoding (matches the `bs58` npm package used by MoonTVPlus)."""
+    leading_zeros = len(data) - len(data.lstrip(b"\x00"))
+    num = int.from_bytes(data, "big")
+    chars = []
+    while num > 0:
+        num, rem = divmod(num, 58)
+        chars.append(BASE58_ALPHABET[rem])
+    return BASE58_ALPHABET[0] * leading_zeros + "".join(reversed(chars))
 
 
 def uptime_value(value: object) -> float:
@@ -204,6 +221,23 @@ def main() -> int:
         except (OSError, json.JSONDecodeError):
             pass
 
+    # MoonTVPlus: { cache_time, api_site: { key: { key, name, api } } }
+    api_site: dict[str, dict[str, str]] = {}
+    used_moontv_keys: set[str] = set()
+    for site in sites:
+        key = make_moontv_key(site["api"])
+        if key in used_moontv_keys:
+            key = f"{key}{hashlib.sha1(site['api'].encode('utf-8')).hexdigest()[:4]}"
+        used_moontv_keys.add(key)
+        api_site[key] = {
+            "key": key,
+            "name": site["name"],
+            "api": site["api"],
+        }
+    moontv_config = {"cache_time": 7200, "api_site": api_site}
+    moontv_content = json.dumps(moontv_config, ensure_ascii=False, indent=2) + "\n"
+    moontv_b58 = base58_encode(json.dumps(moontv_config, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+
     db_content = json.dumps({"sites": sites}, ensure_ascii=False, indent=2) + "\n"
     meta_content = (
         json.dumps(
@@ -225,10 +259,16 @@ def main() -> int:
 
     changed = [
         write_if_changed(ROOT / "db.json", db_content),
+        write_if_changed(ROOT / "moontvplus-config.json", moontv_content),
+        # No trailing newline: bs58.decode() rejects characters outside the Base58 alphabet.
+        write_if_changed(ROOT / "moontvplus-subscription.b58", moontv_b58),
         write_if_changed(ROOT / "sites-meta.json", meta_content),
         write_if_changed(ROOT / "source" / "ziyuanzu-cms-interfaces.json", raw_text),
     ]
-    print(f"[sync] {now}: {len(sites)} sites adapted, changed files: {sum(changed)}")
+    print(
+        f"[sync] {now}: {len(sites)} sites adapted "
+        f"(e-show + MoonTVPlus), changed files: {sum(changed)}"
+    )
     return 0
 
 
