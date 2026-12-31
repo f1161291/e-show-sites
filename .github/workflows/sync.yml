@@ -1,4 +1,4 @@
-name: Sync e-show sites (every 2 hours)
+name: Sync e-show sites (every 8 hours)
 
 on:
   schedule:
